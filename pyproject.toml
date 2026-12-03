@@ -74,6 +74,8 @@ packages = ["src/autotranslate"]
 "Repository"    = "https://github.com/django-commons/django-autotranslate"
 "Issues"        = "https://github.com/django-commons/django-autotranslate/issues"
 "Changelog"     = "https://django-autotranslate.rtfd.io/en/stable/changelog.html"
+"Code of Conduct" = "https://github.com/django-commons/membership/blob/main/CODE_OF_CONDUCT.md"
+"Release Notes" = "https://github.com/django-commons/django-autotranslate/releases"
 
 [tool.uv.dependency-groups]
 docs = { requires-python = ">=3.11.5" }
