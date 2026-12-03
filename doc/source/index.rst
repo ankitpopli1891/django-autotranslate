@@ -39,16 +39,16 @@ Django AutoTranslate
         :target: http://django-autotranslate.readthedocs.io/?badge=latest/
         :alt: Documentation Status
 
-    .. image:: https://codecov.io/gh/ankitpopli1891/django-autotranslate/branch/master/graph/badge.svg
-        :target: https://codecov.io/gh/ankitpopli1891/django-autotranslate
+    .. image:: https://codecov.io/gh/django-commons/django-autotranslate/branch/main/graph/badge.svg
+        :target: https://codecov.io/gh/django-commons/django-autotranslate
         :alt: Code Coverage
 
-    .. image:: https://github.com/ankitpopli1891/django-autotranslate/actions/workflows/test.yml/badge.svg?branch=master
-        :target: https://github.com/ankitpopli1891/django-autotranslate/actions/workflows/test.yml
+    .. image:: https://github.com/django-commons/django-autotranslate/actions/workflows/test.yml/badge.svg?branch=main
+        :target: https://github.com/django-commons/django-autotranslate/actions/workflows/test.yml
         :alt: Test Status
 
-    .. image:: https://github.com/ankitpopli1891/django-autotranslate/actions/workflows/lint.yml/badge.svg
-        :target: https://github.com/ankitpopli1891/django-autotranslate/actions/workflows/lint.yml
+    .. image:: https://github.com/django-commons/django-autotranslate/actions/workflows/lint.yml/badge.svg
+        :target: https://github.com/django-commons/django-autotranslate/actions/workflows/lint.yml
         :alt: Lint Status
 
     .. image:: https://img.shields.io/badge/Published%20on-Django%20Packages-0c3c26

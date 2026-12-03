@@ -38,8 +38,8 @@ exclude_patterns = []
 
 html_theme = "furo"
 html_theme_options = {
-    "source_repository": "https://github.com/ankitpopli1891/django-autotranslate/",
-    "source_branch": "master",
+    "source_repository": "https://github.com/django-commons/django-autotranslate/",
+    "source_branch": "main",
     "source_directory": "doc/source",
 }
 html_title = f"{project} {release}"

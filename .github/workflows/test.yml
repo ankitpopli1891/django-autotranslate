@@ -15,9 +15,9 @@ on:
   push:
     tags-ignore:
       - "*"
-    branches: ["master"]
+    branches: ["main"]
   pull_request:
-    branches: ["master"]
+    branches: ["main"]
     paths:
       - "src/**"
       - "tests/**"

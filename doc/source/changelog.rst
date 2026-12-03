@@ -4,6 +4,11 @@
 Change Log
 ==========
 
+v2.2.0 (2026-12-03)
+===================
+
+* :pypi:`django-autotranslate` is now a part of `django-commons <https://django-commons.org>`_!
+
 v2.1.0 (2026-11-22)
 ===================
 
