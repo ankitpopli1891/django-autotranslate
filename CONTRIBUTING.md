@@ -1,8 +1,10 @@
 # Contributing
 
-Contributions are encouraged! Please use the issue page to submit feature requests or bug reports. Issues with attached PRs will be given priority and have a much higher likelihood of acceptance. Please also open an issue and associate it with any submitted PRs. Before PRs can be merged all added code test coverage must be 100%.
+This project is part of [Django Commons](https://django-commons.org/), a community dedicated to the long-term sustainability of the Django package ecosystem. Django Commons helps maintainers share responsibilities, welcomes new contributors, and provides a path for stewardship to pass between maintainers as their availability and interests change.
 
-We are actively seeking additional maintainers. If you're interested, please open an issue or [contact me](https://github.com/bckohan).
+Contributions of all kinds are welcome, including bug reports, documentation improvements, tests, code, design, and helping others in the community. Whether you're making your first open-source contribution or are interested in becoming a regular contributor or maintainer, we'd love to have your help.
+
+If you're interested in getting more involved, consider [joining Django Commons](https://github.com/django-commons/membership/issues/new?template=new-member.yml) and learning more about our [community values](https://django-commons.org/values/).
 
 ## Installation
 
