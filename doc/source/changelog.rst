@@ -4,6 +4,12 @@
 Change Log
 ==========
 
+v2.2.1 (2026-12-03)
+===================
+
+* Update contributing document.
+* Add some additional project URLs for the CoC and release notes.
+
 v2.2.0 (2026-12-03)
 ===================
 
