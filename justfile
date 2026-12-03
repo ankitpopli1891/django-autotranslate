@@ -291,4 +291,4 @@ validate_version VERSION:
 release VERSION: install check-all
     @just validate_version v{{ VERSION }}
     git tag -s v{{ VERSION }} -m "{{ VERSION }} Release"
-    git push https://github.com/ankitpopli1891/django-autotranslate.git v{{ VERSION }}
+    git push https://github.com/django-commons/django-autotranslate.git v{{ VERSION }}
